@@ -1,0 +1,217 @@
+{
+  "jobNames": {
+    "common": "공통",
+    "warrior": "전사",
+    "taoist": "도사",
+    "sorcerer": "술사",
+    "assassin": "자객",
+    "archer": "궁사",
+    "magic": "원사"
+  },
+  "skillData": {
+    "common": [
+      {
+        "name": "이형환위",
+        "desc": "이동 : 지정한 위치로 이동",
+        "video": "video/common_이형환위.mp4"
+      },
+      {
+        "name": "흡기공",
+        "desc": "유틸 : 체력을 모두 회복합니다.",
+        "video": "video/common_흡기공.mp4"
+      }
+    ],
+    "warrior": [
+      {
+        "name": "탄강기",
+        "desc": "CC : 범위 공격 + 부격효과(공격무공 못씀)",
+        "video": "video/warrior_탄강기.mp4"
+      },
+      {
+        "name": "금강불괴",
+        "desc": "버프 : 방어력, 마법방어력 증가, HP 증가",
+        "video": "video/warrior_금강불괴.mp4"
+      },
+      {
+        "name": "사염검술",
+        "desc": "버프 : 공격강화",
+        "video": "video/warrior_사염검술.mp4"
+      },
+      {
+        "name": "참파격",
+        "desc": "이동 : 적에게 이동, 도주가 가능",
+        "video": "video/warrior_참파격.mp4"
+      },
+      {
+        "name": "반공",
+        "desc": "공격 : 4초간 입는 데미지를 반사",
+        "video": "video/warrior_반공.mp4"
+      },
+      {
+        "name": "백강사자후",
+        "desc": "공격 : 4초간 상대방을 제압 - 특정무공 사용불가, 이동만 가능",
+        "video": "video/warrior_백강사자후.mp4"
+      }
+    ],
+    "taoist": [
+      {
+        "name": "혼령소환술",
+        "desc": "소환 : 혼령 소환, 빨독",
+        "video": "video/taoist_혼령소환술.mp4"
+      },
+      {
+        "name": "음양오행진",
+        "desc": "공격 : 범위 장판",
+        "video": "video/taoist_음양오행진.mp4"
+      },
+      {
+        "name": "신전이술",
+        "desc": "유틸 : 주변 아군 회복 + 선천기공",
+        "video": "video/taoist_신전이술.mp4"
+      },
+      {
+        "name": "암독운계",
+        "desc": "공격 : 1인 타겟 중독,마비 공격",
+        "video": "video/taoist_암독운계.mp4"
+      },
+      {
+        "name": "풍비",
+        "desc": "이동,유틸 : 이동 + 주변 아군 정화 or 적군과 자리 교체",
+        "video": "video/taoist_풍비.mp4"
+      },
+      {
+        "name": "만효부",
+        "desc": "유틸 : 아군 범위 정화&선천, 적군 확률 피해감소 70% 무효화",
+        "video": "video/taoist_만효부.mp4"
+      }
+    ],
+    "sorcerer": [
+      {
+        "name": "화마염폭",
+        "desc": "지속 : 불꽃 장판",
+        "video": "video/sorcerer_화마염폭.mp4"
+      },
+      {
+        "name": "뢰선풍",
+        "desc": "유틸 : 주변마비 + 이동기(소환수 제거)",
+        "video": "video/sorcerer_뢰선풍.mp4"
+      },
+      {
+        "name": "역혈마공",
+        "desc": "공격 : 주변범위 데미지",
+        "video": "video/sorcerer_역혈마공.mp4"
+      },
+      {
+        "name": "낙뢰",
+        "desc": "공격 : 범위 내 강력한 번개를 떨어트림",
+        "video": "video/sorcerer_낙뢰.mp4"
+      },
+      {
+        "name": "환영술",
+        "desc": "유틸 : 본인과 같은 무공을 쓰는 환영을 소환",
+        "video": "video/sorcerer_환영술.mp4"
+      },
+      {
+        "name": "흡마염풍",
+        "desc": "범위공격 : 화마의 기운을 회오리 형태로 구현하여 타겟을 끌어당깁니다.",
+        "video": "video/sorcerer_흡마염풍.mp4"
+      }
+    ],
+    "assassin": [
+      {
+        "name": "낭기식",
+        "desc": "CC : 주변 범위 마비",
+        "video": "video/assassin_낭기식.mp4"
+      },
+      {
+        "name": "월영무",
+        "desc": "유틸 : 은신 돌입",
+        "video": "video/assassin_월영무.mp4"
+      },
+      {
+        "name": "살풍",
+        "desc": "공격 : 강력한 데미지 + 피흡",
+        "video": "video/assassin_살풍.mp4"
+      },
+      {
+        "name": "교악",
+        "desc": "공격 : 범위데미지, 방어무공(주막,금강술 등) 해제(확률)",
+        "video": "video/assassin_교악.mp4"
+      },
+      {
+        "name": "무달경",
+        "desc": "이동 : 타겟의 뒤로 순간이동",
+        "video": "video/assassin_무달경.mp4"
+      },
+      {
+        "name": "영화연격",
+        "desc": "이동,공격 : 일시적으로 피해를 받지 않고, 타겟을 피격 (타겟 주변 1칸 랜덤 착지)",
+        "video": "video/assassin_영화연격.mp4"
+      }
+    ],
+    "archer": [
+      {
+        "name": "낭아섬",
+        "desc": "공격 : 적군 MP 소모 + 마비",
+        "video": "video/archer_낭아섬.mp4"
+      },
+      {
+        "name": "혈룡섬비급",
+        "desc": "공격 : 주변 범위 데미지 + 빙결",
+        "video": "video/archer_혈룡섬비급.mp4"
+      },
+      {
+        "name": "몽안술",
+        "desc": "유틸 : 시야 차단",
+        "video": "video/archer_몽안술.mp4"
+      },
+      {
+        "name": "십이사격",
+        "desc": "유틸 : 타겟의 버프해제(금강불괴, 주술의막 등)",
+        "video": "video/archer_십이사격.mp4"
+      },
+      {
+        "name": "옥쇄술",
+        "desc": "유틸 : 타겟의 발을 묶어 이동기 제한",
+        "video": "video/archer_옥쇄술.mp4"
+      },
+      {
+        "name": "낙뢰살",
+        "desc": "공격 : 타겟 빛 주변 범위에 낙뢰를 발생시킵니다.",
+        "video": "video/archer_낙뢰살.mp4"
+      }
+    ],
+    "magic": [
+      {
+        "name": "천지검기",
+        "desc": "공격 : 범위 무공",
+        "video": "video/magic_천지검기.mp4"
+      },
+      {
+        "name": "용천우신조",
+        "desc": "버프 : HP MP 무공 강화",
+        "video": "video/magic_용천우신조.mp4"
+      },
+      {
+        "name": "회풍강막",
+        "desc": "버프 : 무적 방어막",
+        "video": "video/magic_회풍강막.mp4"
+      },
+      {
+        "name": "전고사려",
+        "desc": "공격 : 넓은 범위 내 전체 몹에게 공격",
+        "video": "video/magic_전고사려.mp4"
+      },
+      {
+        "name": "사취",
+        "desc": "버프 : 타직업의 무공을 빌려서 사용(탄강기,참파격/주술의막,뢰선풍/혼령,신전이술/낭기식,월영무/풍탄보,낭아섬)",
+        "video": "video/magic_사취.mp4"
+      },
+      {
+        "name": "압수",
+        "desc": "디버프,이동 : 회풍강막 해체&사취 해체, 타겟으로 이동",
+        "video": "video/magic_압수.mp4"
+      }
+    ]
+  }
+}

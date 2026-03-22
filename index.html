@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreeSoo 무공설명서 Made by. 김히츠</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="splash">
+    <div class="splash-logo">秀 FreeSoo</div>
+  </div>
+
+  <header class="navbar">
+    <button class="logo" onclick="showIntro()" aria-label="소개 화면으로 이동">秀 FreeSoo</button>
+    <div class="nav-buttons" id="nav-buttons"></div>
+  </header>
+
+  <main class="container">
+    <section id="intro-page">
+      <h1>FreeSoo 무공설명서</h1>
+      <div class="intro-box">
+        <b>📜 제작자 설명</b><br>
+        FreeSoo 플레이어를 위한 실전 무공 설명서입니다.<br><br>
+        도움 주신 분 : 지디, 제로, 돌이, 놀보, 시온, 조앤<br><br>
+        <b>🛠 사용 방법</b><br>
+        상단 직업 버튼을 터치하면 무공 목록이 표시됩니다.<br>
+        로고를 누르면 소개 페이지로 돌아옵니다.<br><br>
+        <b>📦 운영 방식 변경</b><br>
+        이제 무공 데이터는 <code>skills.json</code> 파일에서 관리합니다.<br>
+        영상 교체는 <code>video</code> 폴더의 파일을 바꾸거나, <code>skills.json</code>의 video 경로만 수정하면 됩니다.<br><br>
+        Made by 김히츠
+      </div>
+    </section>
+
+    <section id="skill-page" class="hidden">
+      <div class="page-title-row">
+        <h1 id="job-title"></h1>
+        <div class="page-help">영상을 누르면 크게 볼 수 있습니다.</div>
+      </div>
+      <div id="skill-list"></div>
+    </section>
+  </main>
+
+  <div id="viewer" onclick="closeViewer()">
+    <div class="viewer-inner" onclick="event.stopPropagation()">
+      <button class="viewer-close" onclick="closeViewer()" aria-label="닫기">×</button>
+      <video id="viewer-video" autoplay loop muted playsinline controls></video>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
